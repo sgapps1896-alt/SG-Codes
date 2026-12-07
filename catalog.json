@@ -10,16 +10,28 @@
       "pack_count": 33
     },
     {
-      "id": "tonton",
-      "name": "Tonton",
-      "packs": "categories/tonton.json",
-      "pack_count": 10
+      "id": "new-year-2027",
+      "name": "New Year 2027",
+      "packs": "categories/new-year-2027.json",
+      "pack_count": 11
     },
     {
       "id": "pentol",
       "name": "Pentol",
       "packs": "categories/pentol.json",
       "pack_count": 7
+    },
+    {
+      "id": "tonton",
+      "name": "Tonton",
+      "packs": "categories/tonton.json",
+      "pack_count": 10
+    },
+    {
+      "id": "cat",
+      "name": "Cat",
+      "packs": "categories/cat.json",
+      "pack_count": 8
     },
     {
       "id": "bts",
@@ -50,12 +62,6 @@
       "name": "Chubby Dino",
       "packs": "categories/chubby-dino.json",
       "pack_count": 12
-    },
-    {
-      "id": "cat",
-      "name": "Cat",
-      "packs": "categories/cat.json",
-      "pack_count": 8
     },
     {
       "id": "happy-birthday",
