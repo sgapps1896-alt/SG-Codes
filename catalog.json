@@ -16,10 +16,10 @@
       "pack_count": 11
     },
     {
-      "id": "pentol",
-      "name": "Pentol",
-      "packs": "categories/pentol.json",
-      "pack_count": 7
+      "id": "bts",
+      "name": "BTS",
+      "packs": "categories/bts.json",
+      "pack_count": 12
     },
     {
       "id": "tonton",
@@ -28,16 +28,16 @@
       "pack_count": 10
     },
     {
+      "id": "pentol",
+      "name": "Pentol",
+      "packs": "categories/pentol.json",
+      "pack_count": 7
+    },
+    {
       "id": "cat",
       "name": "Cat",
       "packs": "categories/cat.json",
       "pack_count": 8
-    },
-    {
-      "id": "bts",
-      "name": "BTS",
-      "packs": "categories/bts.json",
-      "pack_count": 2
     },
     {
       "id": "penguin",
