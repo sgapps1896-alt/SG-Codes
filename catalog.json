@@ -200,12 +200,6 @@
       "name": "Independence Day",
       "packs": "categories/independence-day.json",
       "pack_count": 5
-    },
-    {
-      "id": "baby",
-      "name": "Baby",
-      "packs": "categories/baby.json",
-      "pack_count": 19
     }
   ]
 }
