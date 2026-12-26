@@ -22,6 +22,12 @@
       "pack_count": 10
     },
     {
+      "id": "bts",
+      "name": "BTS",
+      "packs": "categories/bts.json",
+      "pack_count": 12
+    },
+    {
       "id": "pentol",
       "name": "Pentol",
       "packs": "categories/pentol.json",
