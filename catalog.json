@@ -16,12 +16,6 @@
       "pack_count": 11
     },
     {
-      "id": "bts",
-      "name": "BTS",
-      "packs": "categories/bts.json",
-      "pack_count": 12
-    },
-    {
       "id": "tonton",
       "name": "Tonton",
       "packs": "categories/tonton.json",
