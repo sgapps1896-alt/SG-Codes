@@ -1,8 +1,8 @@
 {
-  "sticker_packs": [
+  "sticker_s": [
     {
       "identifier": "408",
-      "name": "Dino Pack 1",
+      "name": "Dino 1",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/tray.png",
       "image_data_version": "1",
@@ -11,7 +11,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": true,
+      "animated_sticker_": true,
       "category": "Dino",
       "stickers": [
         {
@@ -138,7 +138,7 @@
     },
     {
       "identifier": "409",
-      "name": "Dino Pack 2",
+      "name": "Dino 2",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/409/tray.png",
       "image_data_version": "1",
@@ -147,7 +147,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": true,
+      "animated_sticker_": true,
       "category": "Dino",
       "stickers": [
         {
@@ -274,7 +274,7 @@
     },
     {
       "identifier": "410",
-      "name": "Dino Pack 3",
+      "name": "Dino 3",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/410/tray.png",
       "image_data_version": "1",
@@ -283,7 +283,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": true,
+      "animated_sticker_": true,
       "category": "Dino",
       "stickers": [
         {
@@ -410,7 +410,7 @@
     },
     {
       "identifier": "411",
-      "name": "Dino Pack 4",
+      "name": "Dino 4",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/411/tray.png",
       "image_data_version": "1",
@@ -419,7 +419,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": true,
+      "animated_sticker_": true,
       "category": "Dino",
       "stickers": [
         {
@@ -546,7 +546,7 @@
     },
     {
       "identifier": "412",
-      "name": "Dino Pack 5",
+      "name": "Dino 5",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/412/tray.png",
       "image_data_version": "1",
@@ -555,7 +555,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": true,
+      "animated_sticker_": true,
       "category": "Dino",
       "stickers": [
         {
@@ -682,7 +682,7 @@
     },
     {
       "identifier": "413",
-      "name": "Dino Pack 6",
+      "name": "Dino 6",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/tray.png",
       "image_data_version": "1",
@@ -691,7 +691,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": true,
+      "animated_sticker_": true,
       "category": "Dino",
       "stickers": [
         {
@@ -806,7 +806,7 @@
     },
     {
       "identifier": "414",
-      "name": "Dino Pack 7",
+      "name": "Dino 7",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/414/tray.png",
       "image_data_version": "1",
@@ -815,7 +815,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": false,
+      "animated_sticker_": false,
       "category": "Dino",
       "stickers": [
         {
@@ -942,7 +942,7 @@
     },
     {
       "identifier": "415",
-      "name": "Dino Pack 8",
+      "name": "Dino 8",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/415/tray.png",
       "image_data_version": "1",
@@ -951,7 +951,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": false,
+      "animated_sticker_": false,
       "category": "Dino",
       "stickers": [
         {
@@ -1078,7 +1078,7 @@
     },
     {
       "identifier": "416",
-      "name": "Dino Pack 9",
+      "name": "Dino 9",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/416/tray.png",
       "image_data_version": "1",
@@ -1087,7 +1087,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": false,
+      "animated_sticker_": false,
       "category": "Dino",
       "stickers": [
         {
@@ -1214,7 +1214,7 @@
     },
     {
       "identifier": "417",
-      "name": "Dino Pack 10",
+      "name": "Dino 10",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/tray.png",
       "image_data_version": "1",
@@ -1223,7 +1223,7 @@
       "publisher_website": "",
       "privacy_policy_website": "",
       "license_agreement_website": "",
-      "animated_sticker_pack": true,
+      "animated_sticker_": true,
       "category": "Dino",
       "stickers": [
         {
